@@ -34,3 +34,6 @@ local_settings.py
 .*
 !/.gitignore
 !/README.md
+
+2026/data/*.txt
+/2026/input/*.txt
