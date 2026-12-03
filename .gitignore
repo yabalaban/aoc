@@ -4,6 +4,7 @@
 # Repository layout. Keep build trees, environments and editor directories closed.
 !/20[0-9][0-9]/
 !/utils/
+!/2025/ravel/
 !/20[0-9][0-9]/Sources/
 !/20[0-9][0-9]/Sources/20[0-9][0-9]/
 !/20[0-9][0-9]/bin/

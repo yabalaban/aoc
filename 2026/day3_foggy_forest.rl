@@ -5,7 +5,7 @@ let tile = pattern {
 }
 
 let maze = #resource("input/day3.txt").parse { lines { many { tile } } }.grid()
-let trees = maze.enumerate { tile => tile == Tree }.map { (pos, _) => pos }
+let trees = maze.enumerate { tile => tile == Tree }.map { ((pos, _)) => pos }
 let forest = trees.to_set()
 
 fn is_square((x, y), (u, v)) {
